@@ -2,7 +2,7 @@
 <h1>Halo warga GitHub, ini Kila 🧑‍🍳</h1>
 
 <p>
-  <b>Mahasiswi Sistem Informasi • Tukang Bikin Sistem Biar Hidup Nggak Ribet</b><br/>
+  <b>Mahasiswi Sistem Informasi • Tukang Bikin Sistem Biar Hidup nda Ribet</b><br/>
   <i>"Izinkan saya memasak... walaupun terminal merah dan laptop mulai bunyi kayak pesawat mau take-off"</i> 💀
 </p>
 
