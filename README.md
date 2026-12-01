@@ -1,10 +1,9 @@
-<!-- Header Estetik Gen-Z -->
+<!-- Header Clean Gen-Z -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="38px" />
-  <h1>Halo warga GitHub, ini Kila! ✨</h1>
+  <h1>Halo warga GitHub, ini Kila</h1>
   <p>
-    <b>Anak Sistem Informasi • Tukang Bikin UI Estetik • Part-time Overthinker</b> 💅<br/>
-    <i>"Izinkan saya memasak... walaupun kadang error-nya bikin nangis pojokan"</i> 🧑‍🍳🔥
+    <b>Anak Sistem Informasi • UI/UX Enthusiast • Part-time Overthinker</b><br/>
+    <i>"Izinkan saya memasak... walaupun kadang error-nya bikin nangis di pojokan"</i>
   </p>
   <p>
     <img src="https://img.shields.io/badge/Let_Her_Cook-F472B6?style=for-the-badge&logo=figma&logoColor=white" />
@@ -18,22 +17,22 @@
 
 <br/>
 
-<!-- Animasi Cewek Anime Lofi di Depan Laptop -->
+<!-- Animasi Cewek Anime di Depan Laptop -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/tarunclub/tarunclub/main/assets/lofi-girl.gif" width="320" alt="Anime Girl Coding" />
 </div>
 
 <br/>
 
-<!-- Tentang Aku (Vibes Santai & Meme) -->
+<!-- Tentang Aku -->
 <div align="center">
-  <h3>🌸 Lore Tentang Aku</h3>
+  <h3>Lore Tentang Aku</h3>
   <p>
-    🎓 Mahasiswi <b>Sistem Informasi</b> yang masih bertahan hidup di tengah gempuran tugas<br/>
-    🎨 Lagi sibuk <i>cooking</i> desain di <b>Figma</b> biar hidup nggak terlalu monokrom<br/>
-    💻 Ngoding pakai <b>Python & MySQL</b> (kalau jalan alhamdulillah, kalau merah yaudah turu)<br/>
-    🎮 Healing jalur <i>Roblox, Heartopia,</i> sama <i>Minecraft</i> pas otak udah ngebul<br/>
-    ✨ Misi utama: <b>Bikin proyek digital yang estetik, sat-set, dan anti-ribet</b>
+    Mahasiswi <b>Sistem Informasi</b> yang masih bertahan hidup di tengah gempuran tugas.<br/>
+    Lagi sibuk <i>cooking</i> desain di <b>Figma</b> biar hidup nggak terlalu monokrom.<br/>
+    Ngoding pakai <b>Python & MySQL</b> (kalau jalan alhamdulillah, kalau merah yaudah turu).<br/>
+    Healing jalur <i>Roblox, Heartopia,</i> sama <i>Minecraft</i> pas otak udah ngebul.<br/>
+    Misi utama: <b>Bikin proyek digital yang estetik, sat-set, dan anti-ribet.</b>
   </p>
 </div>
 
@@ -41,7 +40,7 @@
 
 <!-- Desain & Tech Stack -->
 <div align="center">
-  <h3>🛠️ Senjata Andalan Buat Memasak</h3>
+  <h3>Senjata Andalan Buat Memasak</h3>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -54,7 +53,7 @@
 
 <!-- Game Favorit -->
 <div align="center">
-  <h3>🎮 Zona Healing (Mabar Yuk)</h3>
+  <h3>Zona Healing</h3>
   <img src="https://img.shields.io/badge/Roblox-111827?style=for-the-badge&logo=roblox&logoColor=white" />
   <img src="https://img.shields.io/badge/Heartopia-FFB6C1?style=for-the-badge&logo=nintendo-switch&logoColor=333333" />
   <img src="https://img.shields.io/badge/Minecraft-4CAF50?style=for-the-badge&logo=minecraft&logoColor=white" />
@@ -64,7 +63,7 @@
 
 <!-- Sosial Media / Kontak -->
 <div align="center">
-  <h3>🌐 Ayo Mutualan, Jangan Sungkan!</h3>
+  <h3>Ayo Mutualan</h3>
   <a href="https://instagram.com/__nbhit4khilla" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
@@ -82,5 +81,5 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
-  <sub>✨ Dimasak dengan penuh cinta & kopi oleh <b>Kila</b> • 2026 ✨</sub>
+  <sub>Dimasak dengan penuh dedikasi dan kopi oleh <b>Kila</b> • 2026</sub>
 </div>
