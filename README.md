@@ -3,7 +3,7 @@
 
 <p>
   <b>Mahasiswi Sistem Informasi • Tukang Bikin Sistem Biar Hidup Nda Ribet</b><br/>
-  <i>"Izinkan saya memasak... walaupun terminal merah dan laptop mulai bunyi kayak pesawat mau take-off"</i> 💀
+  <i>"Izinkan saya memasak... walaupun terminal merah"</i> 💀
 </p>
 
 <p>
@@ -25,11 +25,10 @@
 <!-- Tentang Aku (Full Meme & Relatable) -->
 <h3>Status Terkini</h3>
 
-- Mahasiswi **Sistem Informasi** yang mode bertahannya: *"This is fine"* sambil ngadepin error 🔥
-- Prinsip ngoding: **Nggak usah estetik banget yang penting jalan dan fiturnya berguna**
-- Lagi *cooking* desain di **Figma** & database di **MySQL** (kalau query error berarti salah ketik, kalau jalan berarti mukjizat)
-- Ngoding pakai **Python** — *Works on my machine*™
-- Kabur ke *Roblox, Heartopia,* sama *Minecraft* pas otak udah *404 Not Found*
+- Mahasiswi **Sistem Informasi** yang mode bertahannya: *"This is fine"* sambil menghadapi error dan membayangkan gaji 2 digit itu🔥
+- Prinsip ngoding: **tak payah estetik yang penting jalan dan fiturnya berguna**
+- kalau query error berarti salah ketik, kalau jalan berarti mukjizat
+- Kabur ke *Roblox, Heartopia,* sama *Minecraft* pas otak sudah *404 Not Found*
 
 <br/>
 
