@@ -2,8 +2,8 @@
 <h1>Halo warga GitHub, ini Kila 🧑‍🍳</h1>
 
 <p>
-  <b>Mahasiswi Sistem Informasi • Tukang Bikin Sistem Biar Hidup Nda Ribet</b><br/>
-  <i>"Izinkan saya memasak... walaupun terminal merah"</i> 💀
+  <b>Mahasiswi Sistem Informasi • Certified Vibe Coder</b><br/>
+  <i>"Izinkan saya memasak... bersama AI kesayangan walaupun terminal merah"</i> 💀
 </p>
 
 <p>
